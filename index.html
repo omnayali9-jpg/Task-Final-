@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Web Design</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f3f0eb;
+            color: #333333;
+            line-height: 1.7;
+        }
+
+        header {
+            background-color: #354f52;
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        header h1 {
+            margin: 0 0 10px;
+            font-size: 30px;
+        }
+
+        header p {
+            margin: 5px 0;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 18px;
+        }
+
+        section {
+            background-color: white;
+            margin-bottom: 22px;
+            padding: 22px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        h2 {
+            color: #354f52;
+            margin-top: 0;
+            border-bottom: 2px solid #cad2c5;
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            color: #52796f;
+        }
+
+        p {
+            font-size: 16px;
+            text-align: left;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+            width: 500px;
+            height: auto;
+            margin: 18px auto;
+            border-radius: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #b7c4c2;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #52796f;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f3f0eb;
+        }
+
+        a {
+            color: #354f52;
+        }
+
+        button {
+            background-color: #354f52;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            margin: 8px 8px 8px 0;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #52796f;
+        }
+
+        #welcomeMessage {
+            color: #354f52;
+            font-weight: bold;
+            margin-top: 12px;
+        }
+
+        footer {
+            background-color: #354f52;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 24px;
+            }
+
+            section {
+                padding: 16px;
+            }
+
+            th, td {
+                padding: 8px;
+            }
+        }
+
+        .dark-mode {
+            background-color: #202a2b;
+            color: #f3f0eb;
+        }
+
+        .dark-mode section {
+            background-color: #344548;
+        }
+
+        .dark-mode h2,
+        .dark-mode h3,
+        .dark-mode #welcomeMessage,
+        .dark-mode a {
+            color: #d8e2dc;
+        }
+
+        .dark-mode tr:nth-child(even) {
+            background-color: #405457;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>CSS: Styling and Designing Web Pages</h1>
+        <p>Student Name: Omnia Ali Elsayed Ali</p>
+        <p>University ID: 2500748</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Introduction</h2>
+            <p>CSS is used to style web pages and make them more attractive and organized.</p>
+        </section>
+
+        <section>
+            <h2>Main Discussion</h2>
+            <h3>What Is CSS?</h3>
+            <p>CSS stands for Cascading Style Sheets. It describes how HTML elements should be displayed on a screen.</p>
+
+            <h3>Types of CSS</h3>
+            <p>There are three main types of CSS: Inline CSS, Internal CSS, and External CSS.</p>
+
+            <img src="css-design.jpg" alt="CSS web design illustration">
+        </section>
+
+        <section>
+            <h2>CSS Types and Their Uses</h2>
+            <table>
+                <tr>
+                    <th>CSS Type</th>
+                    <th>Usage</th>
+                </tr>
+                <tr>
+                    <td>Inline</td>
+                    <td>Styles one HTML element.</td>
+                </tr>
+                <tr>
+                    <td>Internal</td>
+                    <td>Styles one web page.</td>
+                </tr>
+                <tr>
+                    <td>External</td>
+                    <td>Can style many web pages.</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>Conclusion</h2>
+            <p>CSS is important in web design because it improves the appearance, layout, and readability of web pages.</p>
+        </section>
+
+        <section>
+            <h2>References</h2>
+            <ul>
+                <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">MDN Web Docs</a></li>
+                <li><a href="https://www.w3.org/Style/CSS/" target="_blank">W3C</a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Interactive Features</h2>
+            <button type="button" onclick="showWelcome()">Welcome Message</button>
+            <button type="button" onclick="changeBackground()">Change Background</button>
+            <p id="welcomeMessage" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>CSS Web Design - Final Task</p>
+    </footer>
+
+    <script>
+        function showWelcome() {
+            document.getElementById("welcomeMessage").textContent =
+                "Welcome to my CSS Web Design page. Thank you for visiting!";
+        }
+
+        function changeBackground() {
+            document.body.classList.toggle("dark-mode");
+        }
+    </script>
+
+</body>
+</html>
